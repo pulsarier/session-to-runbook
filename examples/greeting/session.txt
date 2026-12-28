@@ -1,0 +1,4 @@
+T1 python app.py printed Hello. Acceptance requires Welcome.
+T2 I changed theme.txt from light to dark and got Hello again.
+T3 I set config.txt to Welcome.
+T4 python app.py printed Welcome.

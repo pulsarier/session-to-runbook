@@ -1,0 +1,3 @@
+T1 python app.py printed EU-basic. Expected US-express.
+T2 I switched region.txt to US and tier.txt to express in one edit.
+T3 python app.py printed US-express. No individual checks.

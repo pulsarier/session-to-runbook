@@ -1,0 +1,5 @@
+T1 python app.py printed 20. Expected total 30 for three units at ten each.
+T2 I set units.txt to 3 and price.txt to 15 together.
+T3 python app.py printed 45.
+T4 Restored price.txt to 10, kept units.txt at 3.
+T5 python app.py printed 30.
